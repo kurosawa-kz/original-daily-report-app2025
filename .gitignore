@@ -1,0 +1,64 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+
+# Optional npm cache directory
+.npm/
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# dotenv environment variables file
+.env*.local
+.env
+
+# Editor directories and files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build results
+build/
+dist/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+*.swn
+
+# macOS specific
+.DS_Store
+
+# Thumbnails
+.thumbnails/
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# React specific
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
